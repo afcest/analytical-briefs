@@ -1,0 +1,42 @@
+---
+title: "Tendances de la sécurité alimentaire en Afrique subsaharienne"
+subtitle: "Note analytique AfCEST #02"
+author: "AfCEST — Centre Africain d'Études et de Formation"
+date: today
+date-format: long
+format:
+  pdf:
+    documentclass: article
+    geometry: margin=2.5cm
+    toc: true
+    number-sections: true
+    colorlinks: true
+  html:
+    theme: flatly
+    toc: true
+    number-sections: true
+lang: fr
+abstract: |
+  Cette note analyse les tendances récentes de la sécurité alimentaire
+  en Afrique subsaharienne à partir des données IPC, FEWS NET et FAO.
+---
+
+# Résumé exécutif
+
+_Espace réservé pour le résumé exécutif._
+
+# Méthodologie
+
+_Espace réservé pour la méthodologie._
+
+# Résultats
+
+_Espace réservé pour les résultats._
+
+# Recommandations
+
+_Espace réservé pour les recommandations._
+
+# Références
+
+_Espace réservé pour les références._

@@ -1,0 +1,43 @@
+---
+title: "Renforcement des systèmes de santé en Afrique de l'Ouest"
+subtitle: "Note analytique AfCEST #03"
+author: "AfCEST — Centre Africain d'Études et de Formation"
+date: today
+date-format: long
+format:
+  pdf:
+    documentclass: article
+    geometry: margin=2.5cm
+    toc: true
+    number-sections: true
+    colorlinks: true
+  html:
+    theme: flatly
+    toc: true
+    number-sections: true
+lang: fr
+abstract: |
+  Cette note examine les efforts de renforcement des systèmes de santé
+  en Afrique de l'Ouest, avec un accent sur les capacités de surveillance
+  et les indicateurs de prestation de services.
+---
+
+# Résumé exécutif
+
+_Espace réservé pour le résumé exécutif._
+
+# Méthodologie
+
+_Espace réservé pour la méthodologie._
+
+# Résultats
+
+_Espace réservé pour les résultats._
+
+# Recommandations
+
+_Espace réservé pour les recommandations._
+
+# Références
+
+_Espace réservé pour les références._

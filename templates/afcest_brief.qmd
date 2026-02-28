@@ -1,0 +1,55 @@
+---
+title: "Brief Title"
+subtitle: "AfCEST Analytical Brief"
+author: "AfCEST — African Center for Studies and Training"
+date: today
+date-format: long
+format:
+  pdf:
+    documentclass: article
+    geometry: margin=2.5cm
+    toc: true
+    number-sections: true
+    colorlinks: true
+  html:
+    theme: flatly
+    toc: true
+    number-sections: true
+lang: en
+abstract: |
+  Brief abstract summarizing the key findings and recommendations.
+---
+
+# Executive Summary
+
+_Provide a concise overview of the brief's purpose, key findings, and main recommendations._
+
+# Methodology
+
+## Data Sources
+
+_Describe the data sources used in this analysis._
+
+## Analytical Approach
+
+_Describe the methods and tools applied._
+
+# Findings
+
+## Key Finding 1
+
+_Present the first major finding with supporting evidence._
+
+## Key Finding 2
+
+_Present the second major finding with supporting evidence._
+
+# Recommendations
+
+1. **Recommendation 1** — _Description._
+2. **Recommendation 2** — _Description._
+3. **Recommendation 3** — _Description._
+
+# References
+
+_List references here._

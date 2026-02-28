@@ -1,0 +1,43 @@
+---
+title: "Data Quality in Development Surveys"
+subtitle: "AfCEST Analytical Brief #01"
+author: "AfCEST — African Center for Studies and Training"
+date: today
+date-format: long
+format:
+  pdf:
+    documentclass: article
+    geometry: margin=2.5cm
+    toc: true
+    number-sections: true
+    colorlinks: true
+  html:
+    theme: flatly
+    toc: true
+    number-sections: true
+lang: en
+abstract: |
+  This brief examines common data quality challenges in agricultural and
+  socioeconomic surveys conducted for development projects, and proposes
+  standardized approaches to quality assurance.
+---
+
+# Executive Summary
+
+_Placeholder for executive summary._
+
+# Methodology
+
+_Placeholder for methodology._
+
+# Findings
+
+_Placeholder for findings._
+
+# Recommendations
+
+_Placeholder for recommendations._
+
+# References
+
+_Placeholder for references._
